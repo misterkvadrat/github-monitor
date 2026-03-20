@@ -21,4 +21,6 @@ make run
 
 # Или вручную
 go build -o fetcher ./cmd/fetcher
-./fetcher golang/go python/cpython | python3 scripts/analyzer.py
+./fetcher имя-пользователя/имя-репозитория | python3 scripts/analyzer.py 
+
+# Пример: ./fetcher golang/go | python3 scripts/analyzer.py 
